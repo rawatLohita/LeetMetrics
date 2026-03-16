@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", function() {
     const hardLabel = document.getElementById("hard-label");
     const cardStatsContainer = document.querySelector(".stats-cards");
 
-    //return true or false based on a regex
+    
     function validateUsername(username) {
         if(username.trim() === "") {
             alert("Username should not be empty");
@@ -31,9 +31,7 @@ document.addEventListener("DOMContentLoaded", function() {
         try{
             searchButton.textContent = "Searching...";
             searchButton.disabled = true;
-            //statsContainer.classList.add("hidden");
-
-            // const response = await fetch(url);
+            
             const proxyUrl = 'https://cors-anywhere.herokuapp.com/' 
             const targetUrl = 'https://leetcode.com/graphql/';
             
